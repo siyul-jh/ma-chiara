@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:20:41.550Z",
+  "generatedAt": "2026-12-19T20:55:22.443Z",
   "sources": [
     "List-KR",
     "EasyList",
@@ -12,16 +12,16 @@
     30000,
     30000,
     30000,
-    24001
+    23748
   ],
   "rulesPerRulesetFile": 30000,
-  "networkRulesConverted": 114001,
+  "networkRulesConverted": 113748,
   "networkRegexRules": 0,
   "networkRulesDropped": 0,
   "cosmeticSelectorsExtracted": 13507,
-  "cosmeticDomainsExtracted": 8800,
-  "cosmeticRulesSkipped": 1282,
-  "totalNetworkRules": 114001,
+  "cosmeticDomainsExtracted": 8924,
+  "cosmeticRulesSkipped": 1285,
+  "totalNetworkRules": 113748,
   "coreNetworkRules": 30000,
   "totalRegexFilterRules": 0,
   "caps": {
